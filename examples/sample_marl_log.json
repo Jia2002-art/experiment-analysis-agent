@@ -1,0 +1,210 @@
+{
+  "Smax": {
+    "3s_vs_5z": {
+      "adancg": {
+        "seed_0": {
+          "step_0": {
+            "step_count": 100000,
+            "mean_episode_return": [
+              0.4
+            ],
+            "win_rate": [
+              0.1
+            ],
+            "critic_grad_norm_var": [
+              0.9
+            ]
+          },
+          "step_1": {
+            "step_count": 200000,
+            "mean_episode_return": [
+              0.8
+            ],
+            "win_rate": [
+              0.3
+            ],
+            "critic_grad_norm_var": [
+              0.6
+            ]
+          },
+          "step_2": {
+            "step_count": 300000,
+            "mean_episode_return": [
+              1.2
+            ],
+            "win_rate": [
+              0.5
+            ],
+            "critic_grad_norm_var": [
+              0.4
+            ]
+          },
+          "step_3": {
+            "step_count": 400000,
+            "mean_episode_return": [
+              1.55
+            ],
+            "win_rate": [
+              0.75
+            ],
+            "critic_grad_norm_var": [
+              0.25
+            ]
+          }
+        },
+        "seed_1": {
+          "step_0": {
+            "step_count": 100000,
+            "mean_episode_return": [
+              0.35
+            ],
+            "win_rate": [
+              0.08
+            ],
+            "critic_grad_norm_var": [
+              1.0
+            ]
+          },
+          "step_1": {
+            "step_count": 200000,
+            "mean_episode_return": [
+              0.75
+            ],
+            "win_rate": [
+              0.25
+            ],
+            "critic_grad_norm_var": [
+              0.7
+            ]
+          },
+          "step_2": {
+            "step_count": 300000,
+            "mean_episode_return": [
+              1.15
+            ],
+            "win_rate": [
+              0.48
+            ],
+            "critic_grad_norm_var": [
+              0.45
+            ]
+          },
+          "step_3": {
+            "step_count": 400000,
+            "mean_episode_return": [
+              1.5
+            ],
+            "win_rate": [
+              0.7
+            ],
+            "critic_grad_norm_var": [
+              0.3
+            ]
+          }
+        }
+      },
+      "ff_mappo-fixedbeta": {
+        "seed_0": {
+          "step_0": {
+            "step_count": 100000,
+            "mean_episode_return": [
+              0.3
+            ],
+            "win_rate": [
+              0.05
+            ],
+            "critic_grad_norm_var": [
+              1.1
+            ]
+          },
+          "step_1": {
+            "step_count": 200000,
+            "mean_episode_return": [
+              0.6
+            ],
+            "win_rate": [
+              0.18
+            ],
+            "critic_grad_norm_var": [
+              0.85
+            ]
+          },
+          "step_2": {
+            "step_count": 300000,
+            "mean_episode_return": [
+              0.9
+            ],
+            "win_rate": [
+              0.35
+            ],
+            "critic_grad_norm_var": [
+              0.65
+            ]
+          },
+          "step_3": {
+            "step_count": 400000,
+            "mean_episode_return": [
+              1.1
+            ],
+            "win_rate": [
+              0.5
+            ],
+            "critic_grad_norm_var": [
+              0.5
+            ]
+          }
+        },
+        "seed_1": {
+          "step_0": {
+            "step_count": 100000,
+            "mean_episode_return": [
+              0.28
+            ],
+            "win_rate": [
+              0.06
+            ],
+            "critic_grad_norm_var": [
+              1.0
+            ]
+          },
+          "step_1": {
+            "step_count": 200000,
+            "mean_episode_return": [
+              0.55
+            ],
+            "win_rate": [
+              0.2
+            ],
+            "critic_grad_norm_var": [
+              0.82
+            ]
+          },
+          "step_2": {
+            "step_count": 300000,
+            "mean_episode_return": [
+              0.88
+            ],
+            "win_rate": [
+              0.33
+            ],
+            "critic_grad_norm_var": [
+              0.6
+            ]
+          },
+          "step_3": {
+            "step_count": 400000,
+            "mean_episode_return": [
+              1.05
+            ],
+            "win_rate": [
+              0.48
+            ],
+            "critic_grad_norm_var": [
+              0.52
+            ]
+          }
+        }
+      }
+    }
+  }
+}
